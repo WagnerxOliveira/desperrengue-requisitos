@@ -1,0 +1,33 @@
+# ==============================================================================
+# Proteção de Higiene do Repositório (Arquivos de Enunciado e Rascunhos Locais)
+# ==============================================================================
+etapa1.png
+etapa2.png
+01_product_backlog_refinado_1_etapa2.md
+**/etapa1.png
+**/etapa2.png
+**/01_product_backlog_refinado_1_etapa2.md
+
+# Scripts auxiliares e diretórios temporários de geração/auditoria
+tmp/
+temp/
+.tmp/
+scripts_temp/
+*.tmp
+*.bak
+*.py
+*.pyc
+__pycache__/
+
+# Arquivos de Sistema Operacional e IDEs
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Variáveis de ambiente e segredos locais
+.env
+.env.*
