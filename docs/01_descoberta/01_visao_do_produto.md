@@ -1,7 +1,7 @@
 # Visão do Produto — Desperrengue
 
 > **Projeto / Produto:** **Desperrengue** — Marketplace Mobile de Serviços Residenciais Verificados  
-> **Disciplina:** Requisitos de Software — **Prof.** Luiz Gomes (Grupo 14 — Etapa 1: Descoberta · Etapa 2: Refinamento)  
+> **Disciplina:** Requisitos de Software — **Prof.** Luiz Gomes (Grupo 14 — Etapa 1: Descoberta · Etapa 2: Refinamento · Etapa 3: Análise de Sistemas)  
 > **Alunos:** Wagner Oliveira, Washington Freitas, Gabriel de Araújo  
 > **Autor:** Wagner Oliveira Claudiano ([@WagnerxOliveira](https://github.com/WagnerxOliveira))  
 > **Repositório Oficial:** [`https://github.com/WagnerxOliveira/desperrengue-requisitos`](https://github.com/WagnerxOliveira/desperrengue-requisitos)  
@@ -140,7 +140,7 @@ Os cinco objetivos estratégicos abaixo conectam diretamente o problema oficial 
 | **Usuários Primários** | **Profissionais Autônomos (`P2` — Roberto Mendes)** | Converter demandas qualificadas sem custo de anúncio e receber pontualmente 88% líquidos sem risco de calote. | `FN-01`, `FN-02`, `FN-03`, `FN-04`, `FN-05`, `FN-06`, `FN-07` |
 | **Usuários Primários** | **Usuários Duais (`P3` — Carlos Souza)** | Alternar com fluidez entre ofertar sua especialidade e contratar outros profissionais na mesma conta, com governança financeira clara. | `FN-01`, `FN-02`, `FN-03`, `FN-04`, `FN-05`, `FN-07` |
 | **Governança Interna** | **Operações, KYC e Mediação (`P4` — Mariana Costa)** | Auditar dossiês de identidade/registros técnicos em ≤ 24h úteis e julgar disputas com base em evidências imutáveis. | `FN-02`, `FN-07` |
-| **Acadêmico / Produto** | **Prof. Luiz Gomes & Equipe do Grupo 14** | Validar excelência metodológica em Engenharia de Requisitos, rastreabilidade ponta a ponta, aderência INVEST e testabilidade BDD. | Todos os artefatos das Etapas 1 e 2 |
+| **Acadêmico / Produto** | **Prof. Luiz Gomes & Equipe do Grupo 14** | Validar excelência metodológica em Engenharia de Requisitos, rastreabilidade ponta a ponta, aderência INVEST, testabilidade BDD e modelagem orientada a objetos (CRC/UML). | Todos os artefatos das Etapas 1, 2 e 3 |
 | **Reguladores e Normas** | **ANPD (LGPD), Órgãos de Defesa do Consumidor (PROCON/CDC) e Conselhos (`CREA`/`CFT`)** | Conformidade legal em privacidade de dados, transparência de orçamentos e exercício regular de atividades técnicas normatizadas. | `RN-01`..`RN-04`, `RN-10`, `RNF-01`..`RNF-05` |
 
 ---
@@ -183,3 +183,4 @@ flowchart TB
 | **Próximo Artefato (Etapa 1)** | Modelagem de Personas (`P1` a `P4`) | [`./02_personas.md`](./02_personas.md) |
 | **Backlog Inicial (Etapa 1)** | Épicos, Funcionalidades, RNs, RNFs e MoSCoW | [`./03_product_backlog.md`](./03_product_backlog.md) |
 | **Refinamento (Etapa 2)** | Histórias de Usuário, BDD/Gherkin, Wireframes e INVEST | [`../02_refinamento/01_product_backlog_refinado.md`](../02_refinamento/01_product_backlog_refinado.md) |
+| **Análise de Sistemas (Etapa 3)** | Cartões CRC, Modelo de Domínio UML 2.5 e Diagramas de Sequência | [`../03_analise/01_analise_de_sistemas.md`](../03_analise/01_analise_de_sistemas.md) |

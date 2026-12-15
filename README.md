@@ -1,4 +1,4 @@
-# Desperrengue — Engenharia de Requisitos e Product Backlog Refinado
+# Desperrengue — Engenharia de Requisitos, Backlog Refinado e Análise de Sistemas
 
 > *Seu reparo residencial resolvido sem susto, sem taxa abusiva de orçamento e com pagamento protegido em custódia até o PIN de presença.*
 
@@ -6,10 +6,10 @@
 | :--- | :--- |
 | **Projeto / Produto** | **Desperrengue** — Marketplace Mobile de Serviços Residenciais Verificados |
 | **Repositório Oficial** | [`https://github.com/WagnerxOliveira/desperrengue-requisitos`](https://github.com/WagnerxOliveira/desperrengue-requisitos) |
-| **Disciplina** | Requisitos de Software — **Prof.** Luiz Gomes (Grupo 14 — Etapa 1: Descoberta · Etapa 2: Refinamento) |
+| **Disciplina** | Requisitos de Software — **Prof.** Luiz Gomes (Grupo 14 — Etapa 1: Descoberta · Etapa 2: Refinamento · Etapa 3: Análise de Sistemas) |
 | **Alunos** | Wagner Oliveira, Washington Freitas, Gabriel de Araújo |
 | **Autor** | Wagner Oliveira Claudiano ([@WagnerxOliveira](https://github.com/WagnerxOliveira)) |
-| **Referenciais Normativos** | IEEE 29148:2018 · ISO/IEC 25010:2011 · BABOK v3 · Connextra · BDD/Gherkin · INVEST · Lei nº 8.078/1990 (CDC) · Lei nº 13.709/2018 (LGPD) |
+| **Referenciais Normativos** | IEEE 29148:2018 · ISO/IEC 25010:2011 · BABOK v3 · Connextra · BDD/Gherkin · INVEST · OMG UML 2.5.1 · Cartões CRC · OOA/GRASP · Lei nº 8.078/1990 (CDC) · Lei nº 13.709/2018 (LGPD) |
 
 ---
 
@@ -58,7 +58,7 @@ flowchart TB
 
 ---
 
-## 3. Índice Navegável dos Artefatos (Etapas 1 e 2)
+## 3. Índice Navegável dos Artefatos (Etapas 1, 2 e 3)
 
 ### 3.1. Etapa 1 — Descoberta e Engenharia de Requisitos (`docs/01_descoberta/`)
 
@@ -81,6 +81,15 @@ flowchart TB
 | **Wireframe `FN-06`** | [`docs/02_refinamento/img/wireframe-fn06-execucao-evidencias-pin.png`](./docs/02_refinamento/img/wireframe-fn06-execucao-evidencias-pin.png) | Linha do Tempo em Tempo Real, 4 Evidências Fotográficas Obrigatórias e Teclado PIN (Máx. 5 Tentativas) (`HU-020` a `HU-023`) |
 | **Wireframe `FN-07`** | [`docs/02_refinamento/img/wireframe-fn07-reputacao-mutua-disputas.png`](./docs/02_refinamento/img/wireframe-fn07-reputacao-mutua-disputas.png) | Avaliação Bidirecional em Duplo-Cego (48h), Abertura de Disputa e Mesa de Mediação Vinculante `P4` (`HU-024` a `HU-028`) |
 
+### 3.3. Etapa 3 — Análise de Sistemas e Modelagem Orientada a Objetos (`docs/03_analise/`)
+
+| Artefato | Localização | Escopo Técnico |
+| :--- | :--- | :--- |
+| **01. Análise de Sistemas** | [`docs/03_analise/01_analise_de_sistemas.md`](./docs/03_analise/01_analise_de_sistemas.md) | **15 Cartões CRC** coesos, dicionário de tipos de domínio, catálogo auditado de **28 associações bidirecionais**, **2 fluxos críticos de sequência** e matriz de rastreabilidade (`Etapas 1 → 2 → 3`) |
+| **Modelo de Domínio UML 2.5** | [`docs/03_analise/img/modelo-dominio.png`](./docs/03_analise/img/modelo-dominio.png) | Diagrama de Classes de Análise do MVP com **15 classes** (`87` atributos e `69` operações), **28 associações** (`10` composições `◆` + `18` associações) e **56 multiplicidades explícitas** (`0` órfãs) |
+| **Sequência Crítica `HU-013`** | [`docs/03_analise/img/seq-hu013.png`](./docs/03_analise/img/seq-hu013.png) | Envio gratuito de orçamento com validação `KYC`/credencial (`RN-02`/`RN-03`), trava anti-autocontratação (`RN-05`), cálculo ao vivo `12%/88%` (`RN-07`) e bloco `alt` com exceções BDD |
+| **Sequência Crítica `HU-022`** | [`docs/03_analise/img/seq-hu022.png`](./docs/03_analise/img/seq-hu022.png) | Validação presencial do PIN de 6 dígitos pós-4 fotos (`RN-11`), liquidação atômica `88%/12%` (`RN-13`) e bloco `alt` com falha persistida e bloqueio cautelar na 5ª tentativa (`RN-12`) |
+
 ---
 
 ## 4. Quadro de Indicadores Consolidados Auditados
@@ -89,10 +98,12 @@ flowchart TB
 | :--- | :---: | :--- |
 | **Objetivos Estratégicos / Personas** | **5 / 4** | `OBJ-01`..`OBJ-05` · `P1` (Cliente), `P2` (Profissional), `P3` (Dual), `P4` (Operações/KYC/Mediação) |
 | **Épicos / Funcionalidades do Catálogo** | **5 / 14** | `7 MUST` (50,0% — MVP: `FN-01`..`FN-07`), `3 SHOULD` (21,4%), `2 COULD` (14,3%) e `2 WON'T` (14,3%) |
-| **Regras de Negócio / RNFs (ISO 25010)** | **15 / 10** | `RN-01` a `RN-15` · `RNF-01` a `RNF-10` (100% rastreados entre Etapa 1 e Etapa 2) |
+| **Regras de Negócio / RNFs (ISO 25010)** | **15 / 10** | `RN-01` a `RN-15` · `RNF-01` a `RNF-10` (100% rastreados entre as Etapas 1, 2 e 3) |
 | **Histórias de Usuário do MVP (Connextra)** | **28** | `HU-001` a `HU-028` (`17` 🔴 Críticas · `7` 🟠 Altas · `3` 🟡 Médias · `1` 🟢 Baixa) |
 | **Esforço Total Estimado (Fibonacci)** | **114 SP** | `3` de 2 SP (`6`) · `10` de 3 SP (`30`) · `14` de 5 SP (`70`) · `1` de 8 SP (`8`) · `0` de 13 SP |
 | **Critérios de Aceitação BDD / Wireframes** | **112 / 7** | 4 cenários Gherkin por história (`Sucesso`, `Regra/Validação` e `Exceção`) + 7 protótipos PNG (`1672px`) |
+| **Cartões CRC / Modelo de Domínio UML 2.5** | **15 / 28** | `15` classes mapeadas 1:1 (`87` atributos · `69` operações) e `28` associações com `56` multiplicidades (`0` órfãs) |
+| **Diagramas de Sequência Críticos (`alt`)** | **2 / 55** | `HU-013` (`26` mensagens) e `HU-022` (`29` mensagens) validando caminho feliz e cenários BDD de exceção |
 
 ---
 
@@ -119,14 +130,20 @@ desperrengue-requisitos/
     │   ├── 01_visao_do_produto.md
     │   ├── 02_personas.md
     │   └── 03_product_backlog.md
-    └── 02_refinamento/
-        ├── 01_product_backlog_refinado.md
+    ├── 02_refinamento/
+    │   ├── 01_product_backlog_refinado.md
+    │   └── img/
+    │       ├── wireframe-fn01-cadastro-autenticacao-multimodo.png
+    │       ├── wireframe-fn02-verificacao-kyc-credenciais.png
+    │       ├── wireframe-fn03-pedido-servico-emergencia.png
+    │       ├── wireframe-fn04-orcamentos-gratuitos-aceite.png
+    │       ├── wireframe-fn05-carteira-pix-custodia.png
+    │       ├── wireframe-fn06-execucao-evidencias-pin.png
+    │       └── wireframe-fn07-reputacao-mutua-disputas.png
+    └── 03_analise/
+        ├── 01_analise_de_sistemas.md
         └── img/
-            ├── wireframe-fn01-cadastro-autenticacao-multimodo.png
-            ├── wireframe-fn02-verificacao-kyc-credenciais.png
-            ├── wireframe-fn03-pedido-servico-emergencia.png
-            ├── wireframe-fn04-orcamentos-gratuitos-aceite.png
-            ├── wireframe-fn05-carteira-pix-custodia.png
-            ├── wireframe-fn06-execucao-evidencias-pin.png
-            └── wireframe-fn07-reputacao-mutua-disputas.png
+            ├── modelo-dominio.png
+            ├── seq-hu013.png
+            └── seq-hu022.png
 ```

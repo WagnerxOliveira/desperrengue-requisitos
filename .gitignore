@@ -3,10 +3,14 @@
 # ==============================================================================
 etapa1.png
 etapa2.png
+etapa3.png
 01_product_backlog_refinado_1_etapa2.md
+01_diagrama_de_classes_de_dominio_ETAPA_3.md
 **/etapa1.png
 **/etapa2.png
+**/etapa3.png
 **/01_product_backlog_refinado_1_etapa2.md
+**/01_diagrama_de_classes_de_dominio_ETAPA_3.md
 
 # Scripts auxiliares e diretórios temporários de geração/auditoria
 tmp/

@@ -1,7 +1,7 @@
 # ETAPA 2: BACKLOG DO PRODUTO REFINADO — DESPERRENGUE
 
 > **Projeto / Produto:** **Desperrengue** — Marketplace Mobile de Serviços Residenciais Verificados  
-> **Disciplina:** Requisitos de Software — **Prof.** Luiz Gomes (Grupo 14 — Etapa 1: Descoberta · Etapa 2: Refinamento)  
+> **Disciplina:** Requisitos de Software — **Prof.** Luiz Gomes (Grupo 14 — Etapa 1: Descoberta · Etapa 2: Refinamento · Etapa 3: Análise de Sistemas)  
 > **Alunos:** Wagner Oliveira, Washington Freitas, Gabriel de Araújo  
 > **Autor:** Wagner Oliveira Claudiano ([@WagnerxOliveira](https://github.com/WagnerxOliveira))  
 > **Repositório Oficial:** [`https://github.com/WagnerxOliveira/desperrengue-requisitos`](https://github.com/WagnerxOliveira/desperrengue-requisitos)  
@@ -1858,4 +1858,10 @@ Todas as somas, percentuais e conjuntos abaixo foram verificados programaticamen
 
 ---
 
-> **Retornar ao índice principal do repositório:** [`../../README.md`](../../README.md)
+## 4. Navegação entre Artefatos
+
+| Direção | Documento | Vínculo |
+| :--- | :--- | :--- |
+| **Índice Principal** | README Executivo do Repositório | [`../../README.md`](../../README.md) |
+| **Etapa Anterior (Etapa 1)** | Visão do Produto, Personas (`P1`..`P4`) e Product Backlog Inicial (v1) | [`../01_descoberta/01_visao_do_produto.md`](../01_descoberta/01_visao_do_produto.md) · [`../01_descoberta/02_personas.md`](../01_descoberta/02_personas.md) · [`../01_descoberta/03_product_backlog.md`](../01_descoberta/03_product_backlog.md) |
+| **Próxima Etapa (Etapa 3)** | Análise de Sistemas: Cartões CRC, Modelo de Domínio UML 2.5 e Diagramas de Sequência | [`../03_analise/01_analise_de_sistemas.md`](../03_analise/01_analise_de_sistemas.md) |

@@ -1,7 +1,7 @@
 # Modelagem de Personas — Desperrengue
 
 > **Projeto / Produto:** **Desperrengue** — Marketplace Mobile de Serviços Residenciais Verificados  
-> **Disciplina:** Requisitos de Software — **Prof.** Luiz Gomes (Grupo 14 — Etapa 1: Descoberta · Etapa 2: Refinamento)  
+> **Disciplina:** Requisitos de Software — **Prof.** Luiz Gomes (Grupo 14 — Etapa 1: Descoberta · Etapa 2: Refinamento · Etapa 3: Análise de Sistemas)  
 > **Alunos:** Wagner Oliveira, Washington Freitas, Gabriel de Araújo  
 > **Autor:** Wagner Oliveira Claudiano ([@WagnerxOliveira](https://github.com/WagnerxOliveira))  
 > **Repositório Oficial:** [`https://github.com/WagnerxOliveira/desperrengue-requisitos`](https://github.com/WagnerxOliveira/desperrengue-requisitos)  
@@ -217,3 +217,4 @@ Mariana lidera a barreira de entrada e a última instância administrativa de co
 | **Artefato Anterior (Etapa 1)** | Visão do Produto | [`./01_visao_do_produto.md`](./01_visao_do_produto.md) |
 | **Próximo Artefato (Etapa 1)** | Product Backlog Inicial (v1) | [`./03_product_backlog.md`](./03_product_backlog.md) |
 | **Refinamento (Etapa 2)** | Product Backlog Refinado, BDD/Gherkin, Wireframes e INVEST | [`../02_refinamento/01_product_backlog_refinado.md`](../02_refinamento/01_product_backlog_refinado.md) |
+| **Análise de Sistemas (Etapa 3)** | Cartões CRC, Modelo de Domínio UML 2.5 e Diagramas de Sequência | [`../03_analise/01_analise_de_sistemas.md`](../03_analise/01_analise_de_sistemas.md) |

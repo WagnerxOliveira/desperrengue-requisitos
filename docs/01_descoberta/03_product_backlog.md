@@ -1,7 +1,7 @@
 # Product Backlog Inicial (v1) — Desperrengue
 
 > **Projeto / Produto:** **Desperrengue** — Marketplace Mobile de Serviços Residenciais Verificados  
-> **Disciplina:** Requisitos de Software — **Prof.** Luiz Gomes (Grupo 14 — Etapa 1: Descoberta · Etapa 2: Refinamento)  
+> **Disciplina:** Requisitos de Software — **Prof.** Luiz Gomes (Grupo 14 — Etapa 1: Descoberta · Etapa 2: Refinamento · Etapa 3: Análise de Sistemas)  
 > **Alunos:** Wagner Oliveira, Washington Freitas, Gabriel de Araújo  
 > **Autor:** Wagner Oliveira Claudiano ([@WagnerxOliveira](https://github.com/WagnerxOliveira))  
 > **Repositório Oficial:** [`https://github.com/WagnerxOliveira/desperrengue-requisitos`](https://github.com/WagnerxOliveira/desperrengue-requisitos)  
@@ -181,3 +181,4 @@ A tabela abaixo consolida a relação bijetiva exata entre as **7 Funcionalidade
 | **Artefato 01 (Etapa 1)** | Visão do Produto | [`./01_visao_do_produto.md`](./01_visao_do_produto.md) |
 | **Artefato 02 (Etapa 1)** | Modelagem de Personas (`P1` a `P4`) | [`./02_personas.md`](./02_personas.md) |
 | **Próxima Etapa (Etapa 2)** | Product Backlog Refinado, BDD/Gherkin, Wireframes e INVEST | [`../02_refinamento/01_product_backlog_refinado.md`](../02_refinamento/01_product_backlog_refinado.md) |
+| **Análise de Sistemas (Etapa 3)** | Cartões CRC, Modelo de Domínio UML 2.5 e Diagramas de Sequência | [`../03_analise/01_analise_de_sistemas.md`](../03_analise/01_analise_de_sistemas.md) |
