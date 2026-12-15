@@ -86,7 +86,7 @@ flowchart TB
 | Artefato | Localização | Escopo Técnico |
 | :--- | :--- | :--- |
 | **01. Análise de Sistemas** | [`docs/03_analise/01_analise_de_sistemas.md`](./docs/03_analise/01_analise_de_sistemas.md) | **15 Cartões CRC** coesos, dicionário de tipos de domínio, catálogo auditado de **28 associações bidirecionais**, **2 fluxos críticos de sequência** e matriz de rastreabilidade (`Etapas 1 → 2 → 3`) |
-| **Modelo de Domínio UML 2.5** | [`docs/03_analise/img/modelo-dominio.png`](./docs/03_analise/img/modelo-dominio.png) | Diagrama de Classes de Análise do MVP com **15 classes** (`87` atributos e `69` operações), **28 associações** (`10` composições `◆` + `18` associações) e **56 multiplicidades explícitas** (`0` órfãs) |
+| **Modelo de Domínio UML 2.5** | [`docs/03_analise/img/modelo-dominio.png`](./docs/03_analise/img/modelo-dominio.png) | Diagrama de Classes de Análise do MVP com **15 classes** (`88` atributos e `70` operações), **28 associações bidirecionais** (`10` composições `◆───` + `18` associações `────`) e **56 multiplicidades explícitas** (`0` órfãs) |
 | **Sequência Crítica `HU-013`** | [`docs/03_analise/img/seq-hu013.png`](./docs/03_analise/img/seq-hu013.png) | Envio gratuito de orçamento com validação `KYC`/credencial (`RN-02`/`RN-03`), trava anti-autocontratação (`RN-05`), cálculo ao vivo `12%/88%` (`RN-07`) e bloco `alt` com exceções BDD |
 | **Sequência Crítica `HU-022`** | [`docs/03_analise/img/seq-hu022.png`](./docs/03_analise/img/seq-hu022.png) | Validação presencial do PIN de 6 dígitos pós-4 fotos (`RN-11`), liquidação atômica `88%/12%` (`RN-13`) e bloco `alt` com falha persistida e bloqueio cautelar na 5ª tentativa (`RN-12`) |
 
@@ -102,8 +102,8 @@ flowchart TB
 | **Histórias de Usuário do MVP (Connextra)** | **28** | `HU-001` a `HU-028` (`17` 🔴 Críticas · `7` 🟠 Altas · `3` 🟡 Médias · `1` 🟢 Baixa) |
 | **Esforço Total Estimado (Fibonacci)** | **114 SP** | `3` de 2 SP (`6`) · `10` de 3 SP (`30`) · `14` de 5 SP (`70`) · `1` de 8 SP (`8`) · `0` de 13 SP |
 | **Critérios de Aceitação BDD / Wireframes** | **112 / 7** | 4 cenários Gherkin por história (`Sucesso`, `Regra/Validação` e `Exceção`) + 7 protótipos PNG (`1672px`) |
-| **Cartões CRC / Modelo de Domínio UML 2.5** | **15 / 28** | `15` classes mapeadas 1:1 (`87` atributos · `69` operações) e `28` associações com `56` multiplicidades (`0` órfãs) |
-| **Diagramas de Sequência Críticos (`alt`)** | **2 / 55** | `HU-013` (`26` mensagens) e `HU-022` (`29` mensagens) validando caminho feliz e cenários BDD de exceção |
+| **Cartões CRC / Modelo de Domínio UML 2.5** | **15 / 28** | `15` classes mapeadas 1:1 (`88` atributos · `70` operações) e `28` associações bidirecionais com `56` multiplicidades (`0` órfãs) |
+| **Diagramas de Sequência Críticos (`alt`)** | **2 / 56** | `HU-013` (`27` mensagens) e `HU-022` (`29` mensagens) validando caminho feliz e cenários BDD de exceção |
 
 ---
 
